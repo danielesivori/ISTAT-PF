@@ -1,0 +1,32 @@
+# Data
+data/
+
+# Data formats
+*.csv
+*.zip
+*.npz
+*.npy
+*.xls
+*.xlsx
+*.json
+*.parquet
+*.shp
+*.dbf
+*.shx
+*.prj
+*.gpkg
+*.pdf
+*.png
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
